@@ -5,7 +5,7 @@ The oldest version of mercurial supported is 1.9. For the most part 1.8 works, b
 To push a branch, you need to use the "branch/" prefix:
 
 % git checkout branch/next
-# do stuff
+\# do stuff
 % git push origin branch/next
 
 ## Cloning HTTPS
