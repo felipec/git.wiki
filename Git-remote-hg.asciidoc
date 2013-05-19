@@ -1,3 +1,20 @@
+'git-remote-hg' is the official Mercurial bridge for the Git project, once installed, it allows you to clone, fetch and push to and from Mercurial repositories as if they were Git ones:
+
+--------------------------------------
+git clone "hg::http://selenic.com/repo/hello"
+--------------------------------------
+
+Do to this, simply add the 'git-remote-hg' script anywhere in your `$PATH`:
+
+--------------------------------------
+wget https://raw.github.com/felipec/git/fc/master/contrib/remote-helpers/git-remote-hg.py -O ~/bin/git-remote-hg
+chmod +x ~/bin/git-remote-hg
+--------------------------------------
+
+That's it :)
+
+== Notes ==
+
 Remember to run `git gc --aggressive` after cloning a repository, specially if it's a big one. Otherwise lots of space will be wasted.
 
 The oldest version of mercurial supported is 1.9. For the most part 1.8 works, but you might experience some issues.
