@@ -16,8 +16,21 @@ To push a branch, you need to use the "branch/" prefix:
 
 === Cloning HTTPS ===
 
-The best way is specify the user and password in the URL:
+The simplest way is to specify the user and password in the URL:
 
 --------------------------------------
 git clone hg::https://user:password@bitbucket.org/user/repo
 --------------------------------------
+
+You can also use the schemes extension:
+
+--------------------------------------
+[auth]
+bb.prefix = https://bitbucket.org/user/
+bb.username = user
+bb.password = password
+--------------------------------------
+
+Finally, you can also use the https://pypi.python.org/pypi/mercurial_keyring[keyring extension].
+
+However, some of these features require very new versions of 'git-remote-hg', so you might have better luck simply specifying the username and password in the URL.
