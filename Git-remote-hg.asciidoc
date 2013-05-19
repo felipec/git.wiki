@@ -51,3 +51,10 @@ bb.password = password
 Finally, you can also use the https://pypi.python.org/pypi/mercurial_keyring[keyring extension].
 
 However, some of these features require very new versions of 'git-remote-hg', so you might have better luck simply specifying the username and password in the URL.
+
+== Other projects ==
+
+There are other 'git-remote-hg' projects out there, do not confuse this one, this is the one distributed officially by the Git project:
+
+* https://github.com/msysgit/msysgit/wiki/Guide-to-git-remote-hg[msysgit's git-remote-hg]
+* https://github.com/rfk/git-remote-hg[rfk's git-remote-hg]
