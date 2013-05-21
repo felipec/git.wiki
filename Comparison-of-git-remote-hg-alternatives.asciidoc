@@ -28,6 +28,6 @@ You need quite a lot of patches on top of git, so your vanilla version of Git is
 
 It needs 'hg-git', and not very well maintained.
 
-=== https://github.com/todesschaf/git-hg[todesschaf's git-hg] ===
+=== https://github.com/abourget/git-hg-again[git-hg-again] ===
 
-It needs hg-git, and doesn't use git’s remote helper infrastructure either: you have to do 'git hg-clone', 'git hg-pull', etc.
+It needs 'hg-git', and doesn't use git’s remote helper infrastructure: you have to do 'git hg clone', 'git hg pull', etc. Very crude.
