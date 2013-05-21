@@ -68,3 +68,5 @@ There are other 'git-remote-hg' projects out there, do not confuse this one, thi
 
 * https://github.com/msysgit/msysgit/wiki/Guide-to-git-remote-hg[msysgit's git-remote-hg]
 * https://github.com/rfk/git-remote-hg[rfk's git-remote-hg]
+
+For a comparison between these and other projects go https://github.com/felipec/git/wiki/Comparison-of-git-remote-bzr-alternatives[here].
