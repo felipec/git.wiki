@@ -7,7 +7,7 @@ git clone "hg::http://selenic.com/repo/hello"
 To enable this, simply add the 'git-remote-hg' script anywhere in your `$PATH`:
 
 --------------------------------------
-wget https://raw.github.com/felipec/git/fc/master/contrib/remote-helpers/git-remote-hg.py -O ~/bin/git-remote-hg
+wget http://goo.gl/1UcmU -O ~/bin/git-remote-hg
 chmod +x ~/bin/git-remote-hg
 --------------------------------------
 
