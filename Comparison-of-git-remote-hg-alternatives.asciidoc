@@ -1,0 +1,33 @@
+=== hg-git ===
+
+It’s for Mercurial, not Git. So you need to use it through Mercurial's UI. It's good for Mercurial users, not Git users.
+
+If you are only interested in the conversion, 'git-remote-hg' has a configuration option (remote-hg.hg-git-compat) that allows it to behave as hg-git, so the result of a conversion with 'git-remote-hg' is *exactly* the same as one with 'hg-git'.
+
+http://hg-git.github.com/[Reference].
+
+=== fast-export ===
+
+This is a very nice tool, but only allows you to export stuff (fetch an hg repo), and you have to manually run the 'git fast-import' command, setup the marks, and so on. Also, it’s not very well maintained.
+
+http://repo.or.cz/w/fast-export.git[Reference]
+
+=== cosmin's git-hg ===
+
+It needs separate tools, such as ‘hg convert’, and fast-export, and it doesn’t use remote helper infrastructure, so it’s not transparent: you have to run git-hg clone, git-hg fetch, and so on.
+
+=== rfk's git-remote-hg ===
+
+It needs hg-git, and not very well maintained.
+
+=== msysgit's git-remote-hg ===
+
+You need quite a lot of patches on top of git, so your vanilla version of git is not going to cut it. In addition to that it doesn't support as many features; no tags, no bookmarks. Plus it fails all the extensive tests of git-remote-hg.
+
+=== todesschaf's git-hg ===
+
+It needs hg-git, and doesn’t use git’s remote helper infrastructure either: you have to do git hg-clone, git hg-pull, etc.
+
+There might be others, but you get the point.
+
+The situation in bazaar is not much better, but I’m not going to bother listing the tools.
