@@ -64,3 +64,5 @@ There are other 'git-remote-bzr' projects out there, do not confuse this one, th
 
 * https://launchpad.net/bzr-git[bzr-git's git-remote-bzr]
 * https://github.com/lelutin/git-remote-bzr[lelutin 's git-remote-bzr]
+
+For a comparison between these and other projects go https://github.com/felipec/git/wiki/Comparison-of-git-remote-bzr-alternatives[here].
