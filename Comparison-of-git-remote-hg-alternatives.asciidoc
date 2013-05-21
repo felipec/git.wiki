@@ -8,7 +8,7 @@ If you are only interested in the conversion, 'git-remote-hg' has a configuratio
 
 'gitifyhg' is a fork of 'git-remote-hg' (unadmitted) that basically does the same thing with slightly different implementation details and development practices.
 
-'git-remote-hg' has all the features of 'gitifyhg', and then some. It passes all the tests of 'gitifyhg'.
+'git-remote-hg' has all the features of 'gitifyhg', and more. It passes all the tests of 'gitifyhg'.
 
 === http://repo.or.cz/w/fast-export.git[fast-export] ===
 
