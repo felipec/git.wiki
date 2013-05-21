@@ -1,10 +1,10 @@
-'git-remote-hg' is the official Mercurial bridge for the Git project, once installed, it allows you to clone, fetch and push to and from Mercurial repositories as if they were Git ones:
+'git-remote-hg' is the official Mercurial bridge from Git project, once installed, it allows you to clone, fetch and push to and from Mercurial repositories as if they were Git ones:
 
 --------------------------------------
 git clone "hg::http://selenic.com/repo/hello"
 --------------------------------------
 
-Do to this, simply add the 'git-remote-hg' script anywhere in your `$PATH`:
+To enable this, simply add the 'git-remote-hg' script anywhere in your `$PATH`:
 
 --------------------------------------
 wget https://raw.github.com/felipec/git/fc/master/contrib/remote-helpers/git-remote-hg.py -O ~/bin/git-remote-hg
