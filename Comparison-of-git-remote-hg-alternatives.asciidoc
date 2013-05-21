@@ -4,6 +4,12 @@ It’s for Mercurial, not Git. So you need to use it through Mercurial's UI. It'
 
 If you are only interested in the conversion, 'git-remote-hg' has a configuration option (remote-hg.hg-git-compat) that allows it to behave as 'hg-git', so the result of a conversion with 'git-remote-hg' is *exactly* the same as one with 'hg-git'.
 
+=== https://github.com/buchuki/gitifyhg[gitifyhg] ===
+
+'gitifyhg' is a fork of 'git-remote-hg' (unadmitted) that basically does the same thing with slightly different implementation details and development practices.
+
+'git-remote-hg' has all the features of 'gitifyhg', and then some. It passes all the tests of 'gitifyhg'.
+
 === http://repo.or.cz/w/fast-export.git[fast-export] ===
 
 This is a very nice tool, but only allows you to export stuff (fetch an hg repo), and you have to manually run the 'git fast-import' command, setup the marks, and so on. Also, it’s not very well maintained.
