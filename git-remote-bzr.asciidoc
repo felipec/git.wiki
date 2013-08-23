@@ -7,7 +7,7 @@ git clone "bzr::lp:ubuntu/hello"
 To enable this, simply add the 'git-remote-bzr' script anywhere in your `$PATH`:
 
 --------------------------------------
-wget http://goo.gl/Vm3Nz -O ~/bin/git-remote-bzr
+wget https://raw.github.com/felipec/git/fc/master/git-remote-hg.py -O ~/bin/git-remote-bzr
 chmod +x ~/bin/git-remote-bzr
 --------------------------------------
 
