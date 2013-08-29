@@ -15,7 +15,7 @@ That's it :)
 
 == Configuration ==
 
-If you want to see Mercurial revisions as Git notes for commits:
+If you want to see Mercurial revisions as Git commit notes:
 
 --------------------------------------
 % git config core.notesRef refs/notes/hg
