@@ -44,7 +44,7 @@ Felipe Contreras (5):
       remote-helpers: add exec-path links
 ----
 
-Link: https://github.com/felipec/git/commits/fc/remote/reorg-up +
+Link: https://github.com/felipec/git/commits/fc/remote/reorg +
 Patches: http://mid.gmane.org/1381561465-20147-1-git-send-email-felipe.contreras@gmail.com +
 
 === build: add default aliases (v3) ===
@@ -181,7 +181,7 @@ Felipe Contreras (1):
       fetch: add new fetch.default configuration
 ----
 
-Link: https://github.com/felipec/git/commits/fc/fetch/default-up +
+Link: https://github.com/felipec/git/commits/fc/fetch/default +
 Patches: http://mid.gmane.org/1381561625-20624-1-git-send-email-felipe.contreras@gmail.com +
 
 === Version fixes and cleanups (v4) ===
@@ -322,7 +322,7 @@ Felipe Contreras (44):
       request-pull: rewrite to C
 ----
 
-Link: https://github.com/felipec/git/commits/fc/ruby-final +
+Link: https://github.com/felipec/git/commits/fc/ruby +
 Patches: http://mid.gmane.org/1380405849-13000-11-git-send-email-felipe.contreras@gmail.com +
 
 === revision: add --except option (v3) ===
