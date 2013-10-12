@@ -4,3 +4,7 @@ This project's purpose is to keep track of the development of Git's official rem
 
 * https://github.com/felipec/git/wiki/git-remote-hg[remote-hg]
 * https://github.com/felipec/git/wiki/git-remote-bzr[remote-bzr]
+
+But there's also a lot of other goodies.
+
+* https://github.com/felipec/git/wiki/my-patches[My patches]
