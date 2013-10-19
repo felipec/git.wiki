@@ -27,6 +27,16 @@ Many (if not all) version control system tools have shortcuts for their most com
 
 If you have already these aliases, or mapped to something else, your aliases would take precedence over the default ones, so you won't have any problems.
 
+=== Streamlined remote helpers ===
+
+`git-remote-hg` and `git-remote-bzr` are remote helpers that allow two-way communication between Git and Mercurial/Bazaar. These are relatively new but already quite stable and solid. In order to use them in Git mainline you might need a bit of tinkering, and it's not straight-forward to package them for distributions.
+
+With git-fc they are installed by default, and in the right way, making things easier for distributions.
+
+=== Improvements to the transport helper ===
+
+Git mainline doesn't support `--force`, `--dry-run`, or `old:new` refspecs for remote helpers, git-fc does. If you are not familiar with the `old:new` refspec; you can do `git push master:my-master`, which would push your 'master' branch, as if it was named 'my-master' in the remote repository.
+
 === New core.mode configuration ===
 
 The behavior of Git v2.0 is already being defined, but there's no way to test it, if you want to test it, along with all future behaviors, you can enable it by setting the configuration `core.mode = next`.
@@ -43,12 +53,12 @@ It is recommended that you setup this mode for git-fc:
 
   git config --global core.mode progress
 
-=== Streamlined remote helpers ===
+=== Non-ff pulls rejected by default ===
 
-`git-remote-hg` and `git-remote-bzr` are remote helpers that allow two-way communication between Git and Mercurial/Bazaar. These are relatively new but already quite stable and solid. In order to use them in Git mainline you might need a bit of tinkering, and it's not straight-forward to package them for distributions.
+Everybody has agreed this is the way to go in order to avoid the typical Git newbie making the mistake of doing a merge, when perhaps (s)he wanted to do `git reset`, or `git rebase`. Now  git complains that that a non-fast-forward branch is being pulled, so the user has to decide what to do.
 
-With git-fc they are installed by default, and in the right way, making things easier for distributions.
+So the user would have to do either `git pull --merge` or `git pull --rebase`, the former being what Git mainline currently does.
 
-=== Improvements to the transport helper ===
+The user can of course choose the old behavior, which is easy to configure:
 
-Git mainline doesn't support `--force`, `--dry-run`, or `old:new` refspecs for remote helpers, git-fc does. If you are not familiar with the `old:new` refspec; you can do `git push master:my-master`, which would push your 'master' branch, as if it was named 'my-master' in the remote repository.
+  git config --global pull.mode merge
