@@ -39,6 +39,10 @@ In particular, you get these:
   branch.autosetupmerge = always
   mergetool.prompt = false
 
+It is recommended that you setup this mode for git-fc:
+
+  git config --global core.mode progress
+
 === Streamlined remote helpers ===
 
 `git-remote-hg` and `git-remote-bzr` are remote helpers that allow two-way communication between Git and Mercurial/Bazaar. These are relatively new but already quite stable and solid. In order to use them in Git mainline you might need a bit of tinkering, and it's not straight-forward to package them for distributions.
