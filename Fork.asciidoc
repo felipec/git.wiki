@@ -117,3 +117,23 @@ And `git branch -v` will show it as well:
 
 === Support for Ruby ===
 
+There is partial optional support for Ruby. Git already has tooling so any language can use it's plumbing and achieve plenty of tasks:
+
+  IO.popen(%w[git for-each-ref]) do |io|
+    io.each do |line|
+      sha1, kind, name = line.split()
+      # stuff
+    end
+  end
+
+However, this a) requires a process fork, and b) requires I/O communication to get the desired data. While this is not a big deal on many systems, it is in Windows systems where forks are slow, and many Git core programs don't work as well as they do in Linux.
+
+Git has a goal to replace all the core scripts with native C versions, but it's a goal only in name that is not actually pursued. In addition, that still leaves out any third party tools since Git doesn't provide a shared libgit library, which is why an independent libgit2 was needed in the first place.
+
+Ruby bindings solve these problems:
+
+  for_each_ref() do |name, sha1, flags|
+    # stuff
+  end
+
+The command `git ruby` can use such script by providing the bindings for many Git's internal C functions (though not all). Which makes it easier to write Ruby programs that take full advantage of Git without any need of forks, or I/O communication.
