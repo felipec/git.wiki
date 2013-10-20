@@ -147,3 +147,5 @@ All these patches were written by me, Felipe Contreras, but contributions from o
 1. Follows Git coding guidelines and is technically correct according to Git standards
 2. Doesn't break backwards compatibility
 3. It doesn't conflict with other Git features so it can be rebased on newer versions of Git without much maintenance burden
+
+Patches should be sent using `git send-email` to the mailing list git-fc@googlegroups.com.
