@@ -4,7 +4,7 @@ git-fc doesn't include experimental code, or half-assed features, so you can exp
 
 === @ shortcut ===
 
-Foobar. Basically you can use `@` as a shortcut of `HEAD`, in all the cases you can do `@{something}`.
+Basically you can use `@` as a shortcut of `HEAD`, in all the cases you can do `@{something}`.
 
 === Nice 'branch -v' ===
 
@@ -101,8 +101,11 @@ If you set up your upstream to 'mine/feature-a', then `git push` will work, but 
 
 Setting the upstream tracking branch is easy:
 
-  git push --set-publish
-  git branch --set-publish
+  git push --set-publish mine feature-a
+
+Or:
+
+  git branch --set-publish mine/feature-a
 
 And `git branch -v` will show it as well:
 
