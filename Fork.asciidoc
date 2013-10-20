@@ -18,7 +18,7 @@ This is fixed so the branch is showed instead, which is more useful and faster. 
 
 === Default aliases ===
 
-Many (if not all) version control system tools have shortcuts for their most common operations; `hg ci`, `svn co`, `cvs st`. But not Git, git-fc does:
+Many (if not all) version control system tools have shortcuts for their most common operations; `hg ci`, `svn co`, `cvs st`, but not Git... git-fc does:
 
   co = checkout
   ci = commit
