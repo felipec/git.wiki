@@ -62,3 +62,53 @@ So the user would have to do either `git pull --merge` or `git pull --rebase`, t
 The user can of course choose the old behavior, which is easy to configure:
 
   git config --global pull.mode merge
+
+=== Official staging area ===
+
+Everybody already uses the term "staging area" already, and Git developers also agreed it the best term to what is officially referred to as "the index". So git-fc has new options for all commands that modify the staging area (e.g. `git grep --staged`, `git rm --staged`), and also adds a new `git stage` command that makes it easier to work with the staging area.
+
+  'git stage' [options] [--] [<paths>...]
+  'git stage add' [options] [--] [<paths>...]
+  'git stage reset' [-q|--patch] [--] [<paths>...]
+  'git stage diff' [options] [<commit>] [--] [<paths>...]
+  'git stage rm' [options] [--] [<paths>...]
+  'git stage apply' [options] [--] [<paths>...]
+  'git stage edit'
+
+Without any command, `git stage` adds files to the stage, same as `git add`, same as in Git mainline.
+
+=== New fetch.default configuration ===
+
+When you have configured the upstream tracking branch for all your branches, you will probably have tracking branches that point to a local branch, for example 'feature-a' pointing to 'master', in which case you would get something like:
+
+  % git fetch
+  From .
+   * branch            master     -> FETCH_HEAD
+
+Which makes absolutely no sense, since the '.' repository is not even documented, and FETCH_HEAD is a marginally known concept. In this case `git fetch` is basically doing nothing from the user's point of view.
+
+So the user can configure `fetch.default = simple` to get a simple sensible default; `git fetch` will always use 'origin' by default.
+
+=== Publish tracking branch ===
+
+Git mainline doesn't have the greatest support for triangular workflows, a good solution for that is introduce a second "upstream" tracking branch which is for the reverse, the branch you normally push to.
+
+Say you clone a repository (libgit2) in GitHub, then create a branch (feature-a) and push it to your personal repository, you would want to track two branches (origin/master), and (mine/feature-a), but Git mainline only provides support for a single upstream tracking branch.
+
+If you setup your upstream tracking branch to 'origin/master', then you can just do `git rebase` without arguments and git will pick the right branch (origin/master) to rebase to. However, `git push` by default will also try to push to 'origin/master', which is not what you want. Plus `git branch -v` will show how ahead/behind your branch is compared to origin/master, not mine/feature-a.
+
+If you set up your upstream to 'mine/feature-a', then `git push` will work, but `git rebase` won't.
+
+Setting the upstream tracking branch is easy:
+
+  git push --set-publish
+  git branch --set-publish
+
+And `git branch -v` will show it as well:
+
+  fc/branch/fast      177dcad [master, gh/fc/branch/fast] branch: reorganize verbose options
+  fc/stage            abb6ad5 [master, gh/fc/stage] completion: update 'git reset' new stage options
+  fc/transport/improv eb4d3c7 [master, gh/fc/transport/improv] transport-helper: don't update refs in dry-run
+
+=== Support for Ruby ===
+
