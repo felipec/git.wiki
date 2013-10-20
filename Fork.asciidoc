@@ -39,9 +39,9 @@ Git mainline doesn't support `--force`, `--dry-run`, or `old:new` refspecs for r
 
 === New core.mode configuration ===
 
-The behavior of Git v2.0 is already being defined, but there's no way to test it, if you want to test it, along with all future behaviors, you can enable it by setting the configuration `core.mode = next`.
+The behavior of Git v2.0 is already being defined, but there's no way to test it, if you want to test it, along with all future behaviors, you can enable it on git-fc by setting the configuration `core.mode = next`.
 
-In addition to the "next" (v2.0) mode, there's the "progress" mode. This mode enables "next" plus other configurations that have been proposed to change by default in v2.0, but hasn't yet been agreed.
+In addition to the "next" (v2.0) mode, there's the "progress" mode. This mode enables "next" plus other configurations that have been proposed to change by default in v2.0, but there hasn't been agreement.
 
 In particular, you get these:
 
@@ -88,6 +88,8 @@ When you have configured the upstream tracking branch for all your branches, you
 Which makes absolutely no sense, since the '.' repository is not even documented, and FETCH_HEAD is a marginally known concept. In this case `git fetch` is basically doing nothing from the user's point of view.
 
 So the user can configure `fetch.default = simple` to get a simple sensible default; `git fetch` will always use 'origin' by default.
+
+If you use the "progress" mode, this option is also enabled.
 
 === Publish tracking branch ===
 
@@ -137,3 +139,11 @@ Ruby bindings solve these problems:
   end
 
 The command `git ruby` can use this script by providing the bindings for many Git's internal C functions (though not all), which makes it easier to write Ruby programs that take full advantage of Git without any need of forks, or I/O communication.
+
+== Contributions ==
+
+All these patches were written by me, Felipe Contreras, but contributions from other people are welcome, as long as they follow these guidelines:
+
+1. Follows Git coding guidelines and is technically correct according to Git standards
+2. Doesn't break backwards compatibility
+3. It doesn't conflict with other Git features so it can be rebased on newer versions of Git without much maintenance burden
