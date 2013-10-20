@@ -136,4 +136,4 @@ Ruby bindings solve these problems:
     # stuff
   end
 
-The command `git ruby` can use such script by providing the bindings for many Git's internal C functions (though not all). Which makes it easier to write Ruby programs that take full advantage of Git without any need of forks, or I/O communication.
+The command `git ruby` can use this script by providing the bindings for many Git's internal C functions (though not all), which makes it easier to write Ruby programs that take full advantage of Git without any need of forks, or I/O communication.
