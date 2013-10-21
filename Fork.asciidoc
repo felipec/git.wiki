@@ -57,7 +57,7 @@ It is recommended that you setup this mode for git-fc:
 
 Everybody has agreed this is the way to go in order to avoid the typical Git newbie making the mistake of doing a merge, when perhaps (s)he wanted to do `git reset`, or `git rebase`. Now  git complains that that a non-fast-forward branch is being pulled, so the user has to decide what to do.
 
-So the user would have to do either `git pull --merge` or `git pull --rebase`, the former being what Git mainline currently does.
+The user would have to do either `git pull --merge` or `git pull --rebase`, the former being what Git mainline currently does.
 
 The user can of course choose the old behavior, which is easy to configure:
 
