@@ -1,6 +1,6 @@
 Welcome to the felipec's Git wiki.
 
-For information about git-fc see the https://github.com/felipec/git/wiki/fork[fork page].
+For information about *git-fc* see the https://github.com/felipec/git/wiki/fork[fork page].
 
 For information about Git's official remote-helpers: 'git-remote-hg' and 'git-remote-bzr'.
 
