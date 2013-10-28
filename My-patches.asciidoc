@@ -8,7 +8,7 @@ Felipe Contreras (2):
       branch: reorganize verbose options
 ----
 
-Link: https://github.com/felipec/git/commits/fc/branch/fast +
+Link: https://github.com/felipec/git/commits/fc/branch/nice-verbose +
 Patches: http://mid.gmane.org/1381561229-19947-1-git-send-email-felipe.contreras@gmail.com +
 
 === Reject non-ff pulls by default (v4) ===
@@ -26,7 +26,7 @@ Felipe Contreras (7):
       pull: add documentation about non-ff merges
 ----
 
-Link: https://github.com/felipec/git/commits/fc/pull-merge-ff-only +
+Link: https://github.com/felipec/git/commits/fc/pull/merge-ff-only +
 Patches: http://mid.gmane.org/1381561322-20059-1-git-send-email-felipe.contreras@gmail.com +
 
 === remote-helpers: test reorganization (v2) ===
@@ -72,10 +72,10 @@ Felipe Contreras (1):
       Add core.mode configuration
 ----
 
-Link: https://github.com/felipec/git/commits/fc/config-mode-next +
+Link: https://github.com/felipec/git/commits/fc/config/mode-next +
 Patches: http://mid.gmane.org/1381561485-20252-1-git-send-email-felipe.contreras@gmail.com +
 
-=== Officially start moving to the term 'staging area' ===
+=== Officially start moving to the term 'staging area' (v2) ===
 
 Everybody agrees this is the way to go, and yet Junio doesn't comment on the way
 forward.
@@ -99,9 +99,9 @@ Felipe Contreras (14):
 ----
 
 Link: https://github.com/felipec/git/commits/fc/stage +
-Patches: http://mid.gmane.org/1381561488-20294-1-git-send-email-felipe.contreras@gmail.com +
+Patches: http://mid.gmane.org/1381789769-9893-1-git-send-email-felipe.contreras@gmail.com +
 
-=== transport-helper: updates (v3) ===
+=== transport-helper: updates (v4) ===
 
 People have requested --foce --dry-run and old:new support for remote helpers,
 this introduces those options and it was rejected without any reason given.
@@ -121,7 +121,7 @@ Felipe Contreras (10):
 ----
 
 Link: https://github.com/felipec/git/commits/fc/transport/improv +
-Patches: http://mid.gmane.org/1381561533-20381-1-git-send-email-felipe.contreras@gmail.com +
+Patches: http://mid.gmane.org/1382857521-7005-1-git-send-email-felipe.contreras@gmail.com +
 
 === Introduce publish tracking branch ===
 
@@ -227,7 +227,7 @@ Felipe Contreras (20):
 Link: https://github.com/felipec/git/commits/fc/trivial +
 Patches: http://mid.gmane.org/1381561636-20717-1-git-send-email-felipe.contreras@gmail.com +
 
-=== Massive improvents to rebase and cherry-pick (v6) ===
+=== Massive improvements to rebase and cherry-pick (v6) ===
 
 People make a fuss that Ruby support is no-go because we need to move scripts
 to C, and when somebody does the work for that, the work gets ignored, even
