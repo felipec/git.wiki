@@ -11,6 +11,12 @@ Felipe Contreras (2):
 Link: https://github.com/felipec/git/commits/fc/branch/nice-verbose +
 Patches: http://mid.gmane.org/1381561229-19947-1-git-send-email-felipe.contreras@gmail.com +
 
+Patches: http://mid.gmane.org/1381561229-19947-1-git-send-email-felipe.contreras@gmail.com +
+Patches: link:http://mid.gmane.org/1381561229-19947-1-git-send-email-felipe.contreras@gmail.com
+Patches: link:http://mid.gmane.org/1381561229-19947-1-git-send-email-felipe.contreras@gmail.com[text]
+Patches: [text](link:http://mid.gmane.org/1381561229-19947-1-git-send-email-felipe.contreras@gmail.com)
+Patches: [[text|link:http://mid.gmane.org/1381561229-19947-1-git-send-email-felipe.contreras@gmail.com]]
+
 === Reject non-ff pulls by default (v4) ===
 
 The conclusion of the discussions is that this change is good, yet it doesn't move forward.
