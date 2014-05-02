@@ -9,8 +9,6 @@ Felipe Contreras (2):
 ----
 
 Link: https://github.com/felipec/git/commits/fc/branch/nice-verbose +
-Patches: http://mid.gmane.org/1381561229-19947-1-git-send-email-felipe.contreras@gmail.com +
-
 Patches: [[text|http://mid.gmane.org/1381561229-19947-1-git-send-email-felipe.contreras@gmail.com]]
 
 === Reject non-ff pulls by default (v4) ===
