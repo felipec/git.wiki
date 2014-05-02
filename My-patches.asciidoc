@@ -7,7 +7,7 @@ Felipe Contreras (1):
       branch: reorganize verbose options
 ----
 
-Link: https://github.com/felipec/git/tree/fc/branch/nice-verbose +
+Link: https://github.com/felipec/git/commits/fc/branch/nice-verbose +
 Patches: http://article.gmane.org/gmane.comp.version-control.git/246583 +
 
 === Reject non-ff pulls by default (v6) ===
@@ -24,7 +24,7 @@ Felipe Contreras (6):
       pull: add warning on non-ff merges
 ----
 
-Link: https://github.com/felipec/git/tree/fc/pull/ff-only +
+Link: https://github.com/felipec/git/commits/fc/pull/ff-only +
 Patches: http://article.gmane.org/gmane.comp.version-control.git/247901 +
 
 === build: add default aliases (v3) ===
@@ -40,7 +40,7 @@ Felipe Contreras (1):
       build: add default aliases
 ----
 
-Link: https://github.com/felipec/git/tree/fc/default-aliases +
+Link: https://github.com/felipec/git/commits/fc/default-aliases +
 Patches: http://article.gmane.org/gmane.comp.version-control.git/235961 +
 
 === Add core.mode configuration (v3) ===
@@ -52,7 +52,7 @@ Felipe Contreras (1):
       Add core.mode configuration
 ----
 
-Link: https://github.com/felipec/git/tree/fc/config/mode-next +
+Link: https://github.com/felipec/git/commits/fc/config/mode-next +
 Patches: http://article.gmane.org/gmane.comp.version-control.git/235962 +
 
 === Officially start moving to the term 'staging area' (v2) ===
@@ -78,7 +78,7 @@ Felipe Contreras (14):
       completion: update 'git reset' new stage options
 ----
 
-Link: https://github.com/felipec/git/tree/fc/stage +
+Link: https://github.com/felipec/git/commits/fc/stage +
 Patches: http://article.gmane.org/gmane.comp.version-control.git/247074 +
 
 === transport-helper: refspec support ===
@@ -97,7 +97,7 @@ Felipe Contreras (8):
       transport-helper: remove unnecessary strbuf resets
 ----
 
-Link: https://github.com/felipec/git/tree/fc/transport/improv +
+Link: https://github.com/felipec/git/commits/fc/transport/improv +
 Patches: http://article.gmane.org/gmane.comp.version-control.git/246558 +
 
 === Introduce publish tracking branch (v5) ===
@@ -116,7 +116,7 @@ Felipe Contreras (8):
       sha1_name: add support for @{publish} marks
 ----
 
-Link: https://github.com/felipec/git/tree/fc/publish +
+Link: https://github.com/felipec/git/commits/fc/publish +
 Patches: http://article.gmane.org/gmane.comp.version-control.git/246568 +
 
 === fetch: add new fetch.default configuration ===
@@ -130,7 +130,7 @@ Felipe Contreras (2):
       config: add fetch.default=simple to progress mode
 ----
 
-Link: https://github.com/felipec/git/tree/fc/fetch/default +
+Link: https://github.com/felipec/git/commits/fc/fetch/default +
 Patches: http://article.gmane.org/gmane.comp.version-control.git/236033 +
 
 === Version fixes and cleanups (v4) ===
@@ -144,7 +144,7 @@ Felipe Contreras (2):
       version-gen: fix versions
 ----
 
-Link: https://github.com/felipec/git/tree/fc/version-fix +
+Link: https://github.com/felipec/git/commits/fc/version-fix +
 Patches: http://article.gmane.org/gmane.comp.version-control.git/236034 +
 
 === Massive improvents to rebase and cherry-pick (v6) ===
@@ -185,7 +185,7 @@ Felipe Contreras (28):
       rebase: cherry-pick: add copyright
 ----
 
-Link: https://github.com/felipec/git/tree/fc/rebase +
+Link: https://github.com/felipec/git/commits/fc/rebase +
 Patches: http://article.gmane.org/gmane.comp.version-control.git/233396 +
 
 === Support for Ruby (v2) ===
@@ -241,7 +241,7 @@ Felipe Contreras (43):
       request-pull: rewrite to C
 ----
 
-Link: https://github.com/felipec/git/tree/fc/ruby +
+Link: https://github.com/felipec/git/commits/fc/ruby +
 Patches: http://article.gmane.org/gmane.comp.version-control.git/235528 +
 
 === revision: add --except option (v3) ===
@@ -253,7 +253,7 @@ Felipe Contreras (1):
       revision: add --except option
 ----
 
-Link: https://github.com/felipec/git/tree/fc/revision/except +
+Link: https://github.com/felipec/git/commits/fc/revision/except +
 Patches: http://article.gmane.org/gmane.comp.version-control.git/236030 +
 
 === sha1-name: refactor get_sha1() parsing ===
@@ -265,5 +265,5 @@ Felipe Contreras (1):
       sha1-name: refactor get_sha1() parsing
 ----
 
-Link: https://github.com/felipec/git/tree/fc/revision/refactor +
+Link: https://github.com/felipec/git/commits/fc/revision/refactor +
 Patches: http://article.gmane.org/gmane.comp.version-control.git/236029 +
