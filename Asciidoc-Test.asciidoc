@@ -1,1 +1,1 @@
-Patches: http://mid.gmane.org/1381561229-19947-1-git-send-email-felipe.contreras@gmail.com +
+Link: http://mid.gmane.org/test@gmail.com +
