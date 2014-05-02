@@ -1,12 +1,1 @@
-=== branch: improve verbose option ===
-
-People have commented that this is a good change, yet it's ignored.
-
-----
-Felipe Contreras (2):
-      branch: trivial cleanup
-      branch: reorganize verbose options
-----
-
-Link: https://github.com/felipec/git/commits/fc/branch/nice-verbose +
 Patches: http://mid.gmane.org/1381561229-19947-1-git-send-email-felipe.contreras@gmail.com +
