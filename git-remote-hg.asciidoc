@@ -49,13 +49,15 @@ The oldest version of mercurial supported is 1.9. For the most part 1.8 works, b
 
 === Pushing branches ===
 
-To push a branch, you need to use the "branch/" prefix:
+To push a branch, you need to use the "branches/" prefix:
 
 --------------------------------------
-% git checkout branch/next
+% git checkout branches/next
 # do stuff
-% git push origin branch/next
+% git push origin branches/next
 --------------------------------------
+
+All the pushed commits will receive the "next" Mercurial named branch.
 
 *Note*: Make sure you don't have +remote-hg.track-branches+ disabled.
 
@@ -67,7 +69,7 @@ The simplest way is to specify the user and password in the URL:
 git clone hg::https://user:password@bitbucket.org/user/repo
 --------------------------------------
 
-You can also use the schemes extension:
+You can also use the http://mercurial.selenic.com/wiki/SchemesExtension[schemes extension]:
 
 --------------------------------------
 [auth]
@@ -84,11 +86,17 @@ However, some of these features require very new versions of 'git-remote-hg', so
 
 The only major incompatibility is that Git octopus merges (a merge with more than two parents) are not supported.
 
+Mercurial branches and bookmarks have some limitations of Git branches: you can't have both 'dev/feature' and 'dev' (as Git uses files and directories to store them).
+
+Multiple anonymous heads (which are useless anyway) are not supported; you would only see the latest head.
+
+Closed branches are not supported; they are not shown and you can't close or reopen. Additionally in certain rare situations a synchronization issue can occur (https://github.com/felipec/git/issues/65[Bug #65]).
+
 Limitations of the remote-helpers' framework apply. In particular, these commands don't work:
 
-* `git push origin :branch-to-delete`
-* `git push origin old:new` (it will push 'old') (patch available)
-* `git push --dry-run origin branch` (it will push) (patch available)
+* `git push origin :branch-to-delete` (Git v2.0)
+* `git push origin old:new` (it will push 'old') (Git v2.0)
+* `git push --dry-run origin branch` (it will push) (Git v2.0)
 
 == Other projects ==
 
