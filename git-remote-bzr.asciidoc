@@ -17,7 +17,7 @@ That's it :)
 
 Remember to run `git gc --aggressive` after cloning a repository, specially if it's a big one. Otherwise lots of space will be wasted.
 
-The oldest version of mercurial supported is 2.0. Older versions are not tested.
+The oldest version of Bazaar supported is 2.0. Older versions are not tested.
 
 === Branches vs. repositories ===
 
@@ -55,8 +55,8 @@ git fetch
 Limitations of the remote-helpers' framework apply. In particular, these commands don't work:
 
 * `git push origin :branch-to-delete`
-* `git push origin old:new` (it will push 'old') (patch available)
-* `git push --dry-run origin branch` (it will push) (patch available)
+* `git push origin old:new` (it will push 'old') (Git v2.0)
+* `git push --dry-run origin branch` (it will push) (Git v2.0)
 
 == Other projects ==
 
