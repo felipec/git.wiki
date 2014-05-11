@@ -4,8 +4,10 @@ For information about *git-fc* see the https://github.com/felipec/git/wiki/fork[
 
 For information about Git's official remote-helpers: 'git-remote-hg' and 'git-remote-bzr'.
 
-* https://github.com/felipec/git/wiki/git-remote-hg[remote-hg]
-* https://github.com/felipec/git/wiki/git-remote-bzr[remote-bzr]
+Other related projects:
+
+* https://github.com/felipec/git-remote-hg[git-remote-hg]
+* https://github.com/felipec/git-remote-bzr[git-remote-bzr]
 
 And my proposed patches for Git mainline:
 
