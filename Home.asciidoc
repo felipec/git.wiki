@@ -1,8 +1,6 @@
 Welcome to the felipec's Git wiki.
 
-For information about *git-fc* see the https://github.com/felipec/git/wiki/fork[fork page].
-
-For information about Git's official remote-helpers: 'git-remote-hg' and 'git-remote-bzr'.
+For information about *git-fc* see the http://felipec.github.io/git/[home page].
 
 Other related projects:
 
@@ -11,6 +9,6 @@ Other related projects:
 * https://github.com/felipec/git-related[git-related]
 * https://github.com/felipec/git-reintegrate[git-reintegrate]
 
-And my proposed patches for Git mainline:
+And my proposed patches for Git mainline and their status:
 
 * https://github.com/felipec/git/wiki/my-patches[My patches]
