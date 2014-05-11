@@ -2,7 +2,7 @@ Install the dependencies if you need (devel packages of curl, expat, perl, opens
 
     make install
 
-That's it :)
+That's it :) It will install the necessary files into your home directory.
 
 Make sure '~/bin' is present in your '$PATH' environment variable.
 
