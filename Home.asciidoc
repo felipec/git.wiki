@@ -9,7 +9,7 @@ Other related projects:
 * https://github.com/felipec/git-remote-hg[git-remote-hg]
 * https://github.com/felipec/git-remote-bzr[git-remote-bzr]
 * https://github.com/felipec/git-related[git-related]
-* https://github.com/felipec/git-integrate[git-integrate]
+* https://github.com/felipec/git-reintegrate[git-reintegrate]
 
 And my proposed patches for Git mainline:
 
