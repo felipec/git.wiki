@@ -1,0 +1,9 @@
+Install the dependencies if you need (devel packages of curl, expat, perl, openssl, pcre), then:
+
+    make install
+
+That's it :)
+
+Make sure '~/bin' is present in your '$PATH' environment variable.
+
+    export PATH=~/bin:$PATH
