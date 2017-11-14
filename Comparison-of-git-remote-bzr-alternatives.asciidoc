@@ -1,6 +1,6 @@
 === http://wiki.bazaar.canonical.com/BzrFastImport[bzr-fastimport] ===
 
-All the tools below do require this plugin for the fast-import/fast-export functionality, but unfortunately it's very badly maintained. As a succinct example, there's a common https://bugs.launchpad.net/bzr/+bug/541626[bug] that is triggered easily, has a known solution, and yet hasn't been fixed in years.
+All the tools below do require this plugin for the fast-import/fast-export functionality, but unfortunately it's very badly maintained. As a succinct example, there was a common https://bugs.launchpad.net/bzr/+bug/541626[bug] that was triggered easily, had a known solution, and yet it took almost 4 years to be fixed.
 
 === https://launchpad.net/bzr-git[bzr-git] ===
 
