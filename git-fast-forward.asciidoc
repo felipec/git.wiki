@@ -92,7 +92,7 @@ Rebasing on the other hand rewrites the history:
 
 The commits that diverged (X and Y) are rewritten as if they were created on top
 of the new base (A). This creates a linear history, which is cleaner, but some
-people prefer to preserve the original hsitory.
+people prefer to preserve the original history.
 
 In both cases it's likely you would have to resolve conflicts, the difference is
 that in a merge you would have to do it all at once in one commit, while with a
