@@ -1,8 +1,12 @@
 === http://hg-git.github.com/[hg-git] ===
 
-It’s for Mercurial, not Git. So you need to use it through Mercurial's UI. It's good for Mercurial users, not Git users.
+It's for Mercurial, not Git. So you need to use it through Mercurial's UI. It's good for Mercurial users, not Git users.
 
 If you are only interested in the conversion, 'git-remote-hg' has a configuration option (remote-hg.hg-git-compat) that allows it to behave as 'hg-git', so the result of a conversion with 'git-remote-hg' is *exactly* the same as one with 'hg-git'.
+
+=== https://github.com/mnauw/git-remote-hg[mnauw/git-remote-hg] ===
+
+A friendly fork of 'git-remote-hg' which is mostly in sync, but it has a few extra features that I'm still thinking how to merge into this project properly.
 
 === https://github.com/buchuki/gitifyhg[gitifyhg] ===
 
