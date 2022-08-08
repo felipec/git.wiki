@@ -1,37 +1,37 @@
-=== http://hg-git.github.com/[hg-git] ===
+=== https://hg-git.github.io/[hg-git] ===
 
 It's for Mercurial, not Git. So you need to use it through Mercurial's UI. It's good for Mercurial users, not Git users.
 
-If you are only interested in the conversion, 'git-remote-hg' has a configuration option (remote-hg.hg-git-compat) that allows it to behave as 'hg-git', so the result of a conversion with 'git-remote-hg' is *exactly* the same as one with 'hg-git'.
+If you are only interested in the conversion, `git-remote-hg` has a configuration option (`remote-hg.hg-git-compat`) that allows it to behave as `hg-git`, so the result of a conversion with `git-remote-hg` is *exactly* the same as one with `hg-git`.
 
 === https://github.com/mnauw/git-remote-hg[mnauw/git-remote-hg] ===
 
-A friendly fork of 'git-remote-hg' which is mostly in sync, but it has a few extra features that I'm still thinking how to merge into this project properly.
+A friendly fork of `git-remote-hg` which is mostly in sync, but it has a few extra features that I'm still thinking how to merge into this project properly.
 
 === https://github.com/buchuki/gitifyhg[gitifyhg] ===
 
-'gitifyhg' is a fork of 'git-remote-hg' (unadmitted) that basically does the same thing with slightly different implementation details and development practices.
+`gitifyhg` is a fork of `git-remote-hg` (unadmitted) that basically does the same thing with slightly different implementation details and development practices. Seems to be dead now.
 
-'git-remote-hg' has all the features of 'gitifyhg', and more. It passes all the tests of 'gitifyhg'.
+`git-remote-hg` has all the features of `gitifyhg`, and more. It passes all the tests of `gitifyhg`.
 
 === http://repo.or.cz/w/fast-export.git[fast-export] ===
 
-This is a very nice tool, but only allows you to export stuff (fetch an hg repo), and you have to manually run the 'git fast-import' command, setup the marks, and so on. Also, it’s not very well maintained.
+This is a very nice tool, but only allows you to export stuff (fetch an hg repo), and you have to manually run the `git fast-import` command, setup the marks, and so on. It was unmaintained for a while, but seems to be back alive.
 
 === https://github.com/cosmin/git-hg[cosmin's git-hg] ===
 
-It needs separate tools, such as ‘hg convert’, and 'fast-export', and it doesn't use remote helper infrastructure, so it’s not transparent: you have to run 'git-hg clone', 'git-hg fetch', and so on.
+It needs separate tools, such as `hg convert`, and `git fast-export`, and it doesn't use remote helper infrastructure, so it's not transparent: you have to run `git-hg clone`, `git-hg fetch`, and so on.
 
-Not very well maintained.
+Not well maintained.
 
 === https://github.com/msysgit/msysgit/wiki/Guide-to-git-remote-hg[msysgit's git-remote-hg] ===
 
-You need quite a lot of patches on top of git, so your vanilla version of Git is not going to cut it. In addition to that it doesn't support as many features; no tags, no bookmarks. Plus it fails all the extensive tests of 'git-remote-hg'.
+You need quite a lot of patches on top of git, so your vanilla version of Git is not going to cut it. In addition to that it doesn't support as many features: no tags, no bookmarks. Plus it fails all the extensive tests of `git-remote-hg`.
 
 === https://github.com/rfk/git-remote-hg[rfk's git-remote-hg] ===
 
-It needs 'hg-git', and not very well maintained.
+It needs `hg-git`, and is dead now.
 
 === https://github.com/abourget/git-hg-again[git-hg-again] ===
 
-It needs 'hg-git', and doesn't use git’s remote helper infrastructure: you have to do 'git hg clone', 'git hg pull', etc. Very crude.
+It needs `hg-git`, doesn't use git's remote helper infrastructure: you have to do `git hg clone`, `git hg pull`, etc. Very crude, and hasn't received updates in a decade.
