@@ -18,7 +18,7 @@ It will take time for me to compile the **actual** reasons that likely lead to t
 
 ---
 
-In their public statement ([Git's Code of Conduct, and community updates](https://lore.kernel.org/git/ZF%2F38DXNYMsZjvy4@nand.local/) the committee argues that I was warned with a temporary ban:
+In their public statement ([Git's Code of Conduct, and community updates](https://lore.kernel.org/git/ZF%2F38DXNYMsZjvy4@nand.local/)) the committee argues that I was warned with a temporary ban:
 
 > Previous violations and related complaints resulted in the PLC's July, 2021 decision to temporarily ban him from the community for three months.
 
