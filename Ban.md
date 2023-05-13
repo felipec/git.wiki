@@ -47,6 +47,6 @@ I find the punishment by the committee unfair and disproportionate, and the fact
 
 But it does not surprise me, as I was not allowed to appeal the previous decision either, so their lack of due process was already known to me.
 
-After 15 years of contributions I made on my own free time, I was not allowed one final message, nor was I thanked for all my work.
+After 15 years of contributions I made entirely on a voluntary basis I was not allowed one final message, nor was I thanked for all my work.
 
 Goodbye git.
