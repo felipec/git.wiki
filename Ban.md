@@ -22,7 +22,6 @@ In their public statement ([Git's Code of Conduct, and community updates](https:
 
 > Previous violations and related complaints resulted in the PLC's July, 2021 decision to temporarily ban him from the community for three months.
 
-
 This is a **lie**.
 
 I have **never** been temporarily banned from the community. In July 2021 the committee requested that I temporarily stopped engaging with certain members of the community for three months. **Not** the whole community.
@@ -38,7 +37,7 @@ I sought clarification and by proxy (since they didn't want me to contact them d
 
 I fulfilled their request in full.
 
-I kept sending patches to the mailing list but did not contact anyone on the list they gave me.
+I kept sending patches to the mailing list, but did not contact anyone on the list they gave me.
 
 The current committee is using this as an excuse for a permanent ban, but this is a completely **lie**. I have **never** been previous banned from the community, temporarily or otherwise.
 
@@ -46,4 +45,4 @@ The current committee is using this as an excuse for a permanent ban, but this i
 
 I find the punishment by the committee unfair and disproportionate, and the fact that they are forbidding me from appealing their decision authoritarian.
 
-But it does not surprise me, as I was not allowed to appeal the previous warning either, so their lack of due process was already known to me.
+But it does not surprise me, as I was not allowed to appeal the previous decision either, so their lack of due process was already known to me.
