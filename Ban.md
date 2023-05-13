@@ -18,9 +18,12 @@ It will take time for me to compile the **actual** reasons that likely lead to t
 
 ---
 
-The committee is likely going to argue that they did in fact warn me, as I was previous banned from the community temporary, as that's what Junio C Hamano recently argued, and so did Jeff King (Junio's second in command and previous committee member).
+In their public statement ([Git's Code of Conduct, and community updates](https://lore.kernel.org/git/ZF%2F38DXNYMsZjvy4@nand.local/) the committee argues that I was warned with a temporary ban:
 
-But this is a **lie**.
+> Previous violations and related complaints resulted in the PLC's July, 2021 decision to temporarily ban him from the community for three months.
+
+
+This is a **lie**.
 
 I have **never** been temporarily banned from the community. In July 2021 the committee requested that I temporarily stopped engaging with certain members of the community for three months. **Not** the whole community.
 
@@ -29,19 +32,15 @@ Their actual request verbatim was the following:
 > \*\*No interaction from you with the people involved in the above emails, including unsolicited interaction with those enforcing the
 Code of Conduct for 3 months.**
 
-I sought clarification and by proxy got the response:
+I sought clarification and by proxy (since they didn't want me to contact them directly) got the response:
 
 > The "warning" from CoC is really about not engaging with folks who might not want to engage with him. If he wants to send patches to the list, I don't think the warning precludes that.
 
 I fulfilled their request in full.
 
-I kept sending patches but did not contact anyone on the list they gave me.
+I kept sending patches to the mailing list but did not contact anyone on the list they gave me.
 
-The current committee used this as an excuse for a permanent ban, saying:
-
-> You have already been temporarily banned from the community in July of 2021
-
-This is a completely **lie**. I have **never** been previous banned from the community, temporarily or otherwise.
+The current committee is using this as an excuse for a permanent ban, but this is a completely **lie**. I have **never** been previous banned from the community, temporarily or otherwise.
 
 ---
 
