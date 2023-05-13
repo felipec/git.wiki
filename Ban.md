@@ -49,4 +49,4 @@ But it does not surprise me, as I was not allowed to appeal the previous decisio
 
 After 15 years of contributions I made on my own free time, I was not allowed one final message, nor was I thanked for all my work.
 
-Good bye git.
+Goodbye git.
