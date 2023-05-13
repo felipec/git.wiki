@@ -1,4 +1,4 @@
-I have just been notified by The Git Project Leadership Committee that I have been permanently banned from the Git project.
+I have been permanently banned from the Git project by The Git Project Leadership Committee.
 
 This does not come to a surprise to me, since Junio C Hamano (the maintainer of the Git project and member of the committee) has a personal vendetta against me, and yesterday (2023-05-12) appeared to be visibly angry with me (enough so that [he could not write correctly](https://lore.kernel.org/git/xmqqh6shnrur.fsf@gitster.g/)). 23 hours later I'm permanently banned with **zero warning**.
 
@@ -22,7 +22,7 @@ In their public statement ([Git's Code of Conduct, and community updates](https:
 
 > Previous violations and related complaints resulted in the PLC's July, 2021 decision to temporarily ban him from the community for three months.
 
-This is a **lie**.
+This is **not true**.
 
 I have **never** been temporarily banned from the community. In July 2021 the committee requested that I temporarily stopped engaging with certain members of the community for three months. **Not** the whole community.
 
@@ -39,7 +39,7 @@ I fulfilled their request in full.
 
 I kept sending patches to the mailing list, but did not contact anyone on the list they gave me.
 
-The current committee is using this as an excuse for a permanent ban, but this is a completely **lie**. I have **never** been previous banned from the community, temporarily or otherwise.
+The current committee is using this as an excuse for a permanent ban, but this is a **lie**. I have **never** been previous banned from the community, temporarily or otherwise.
 
 ---
 
