@@ -46,3 +46,5 @@ This is a completely **lie**. I have **never** been previous banned from the com
 ---
 
 I find the punishment by the committee unfair and disproportionate, and the fact that they are forbidding me from appealing their decision authoritarian.
+
+But it does not surprise me, as I was not allowed to appeal the previous warning either, so their lack of due process was already known to me.
