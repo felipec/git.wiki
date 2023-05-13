@@ -26,7 +26,7 @@ I have **never** been temporarily banned from the community. In July 2021 the co
 
 Their actual request verbatim was the following:
 
-> **No interaction from you with the people involved in the above emails, including unsolicited interaction with those enforcing the
+> \*\*No interaction from you with the people involved in the above emails, including unsolicited interaction with those enforcing the
 Code of Conduct for 3 months.**
 
 I sought clarification and by proxy got the response:
@@ -42,3 +42,7 @@ The current committee used this as an excuse for a permanent ban, saying:
 > You have already been temporarily banned from the community in July of 2021
 
 This is a completely **lie**. I have **never** been previous banned from the community, temporarily or otherwise.
+
+---
+
+I find the punishment by the committee unfair and disproportionate, and the fact that they are forbidding me from appealing their decision authoritarian.
