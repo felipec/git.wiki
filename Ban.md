@@ -24,9 +24,9 @@ In their public statement ([Git's Code of Conduct, and community updates](https:
 
 This is **not true**.
 
-I have **never** been temporarily banned from the community. In July 2021 the committee requested that I temporarily stopped engaging with certain members of the community for three months. **Not** the whole community.
+I have **never** been temporarily banned from the community. In July 2021 the committee requested that I temporarily stop engaging with certain members of the community for three months. **Not** the whole community.
 
-Their actual request verbatim was the following:
+Their actual request verbatim, was the following:
 
 > \*\*No interaction from you with the people involved in the above emails, including unsolicited interaction with those enforcing the
 Code of Conduct for 3 months.**
@@ -39,14 +39,14 @@ I fulfilled their request in full.
 
 I kept sending patches to the mailing list, but did not contact anyone on the list they gave me.
 
-The current committee is using this as an excuse for a permanent ban, but this is a **lie**. I have **never** been previous banned from the community, temporarily or otherwise.
+The current committee is using this as an excuse for a permanent ban, but this is a **lie**. I have **never** been previously banned from the community, temporarily or otherwise.
 
 ---
 
 I find the punishment by the committee unfair and disproportionate, and the fact that they are forbidding me from appealing their decision authoritarian.
 
-But it does not surprise me, as I was not allowed to appeal the previous decision either, so their lack of due process was already known to me.
+But it does not surprise me, as I was not allowed to appeal their previous decision either, so their lack of due process was already known to me.
 
-After 15 years of contributions I made entirely on a voluntary basis I was not allowed one final message, nor was I thanked for all my work.
+After 15 years of contributions I made entirely on a voluntary basis, I was not granted one final message, nor was I thanked for all my work.
 
 Goodbye git.
