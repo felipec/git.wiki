@@ -10,7 +10,7 @@ As a reward of all my selfless contributions to the Git community—100% of whic
 
 Being a moderator of various communities myself, this is something I don't do, even to random users I do not know. I always give several warnings before hitting them with the permanent ban hammer, and afterwards they always have the opportunity to appeal the decision and present their case as much as they want.
 
-I do this not just because I believe it's the right thing to do, but because I believe it's standard practice in all healthy communities and societies for a reason: people in positions of authority are human, and all humans make mistakes. Bosses, police officers, even judges make mistakes. Any person in a position of authority should accept the possibility that they could have made a mistake, which is why trials and appeals exist. Miscarriages of justice exist, even when people are allowed to defend themselves.
+I do this not just because I believe it's the right thing to do, but because I believe it's standard practice in all healthy communities and societies for a reason: people in positions of authority are human, and all humans make mistakes. Bosses, police officers, even judges make mistakes. Any person in a position of authority should accept the possibility that they could have made a mistake, which is why trials and appeals exist. Miscarriages of justice do happen, even when people are allowed to defend themselves.
 
 The Git Project Leadership Committee never warned me—not even a single time—and did not allow me to appeal their decision or defend myself.
 
@@ -35,7 +35,7 @@ Their actual request verbatim, was the following:
 > \*\*No interaction from you with the people involved in the above emails, including unsolicited interaction with those enforcing the
 Code of Conduct for 3 months.**
 
-I sought clarification and by proxy (since they didn't want me to contact them directly) got the response:
+I sought clarification by proxy (since they didn't want me to contact them directly), and got the response:
 
 > The "warning" from CoC is really about not engaging with folks who might not want to engage with him. If he wants to send patches to the list, I don't think the warning precludes that.
 
@@ -44,6 +44,15 @@ I fulfilled their request in full.
 I kept sending patches to the mailing list, but did not contact anyone on the list they gave me.
 
 The current committee is using this as an excuse for a permanent ban, but this is a **lie**. I have **never** been previously banned from the community, temporarily or otherwise.
+
+Furthermore, the committee said:
+
+> Despite our repeated efforts (including applying corrective action as laid out in the CoC), Felipe Contreras has continued to violate the
+CoC, leading to numerous complaints from community members.
+
+That's once again **not true**. There were no repeated efforts, as only **one** decision was made, and that was a warning to not engage with certain people temporarily, not a temporary ban from the whole community.
+
+If in their opinion I violated the CoC repeatedly, I was **never** made aware of that. The committee has only contacted me once, two years ago, and did not allow me to reply.
 
 ---
 
