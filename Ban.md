@@ -60,7 +60,7 @@ I find the punishment by the committee unfair and disproportionate—especially 
 
 But it does not surprise me, as I was not allowed to appeal their previous decision either, so their lack of due process was already known to me.
 
-After 15 years of contributions I made entirely on a voluntary basis, I was not granted one final message. I wasn't even thanked for all my work. I was just blocked from the list like a filthy troll.
+After 15 years of contributions I made entirely on a voluntary basis, I was not granted one final message. I wasn't even thanked for all my work. I was just blocked from the list with no recourse like a filthy troll—worse than that actually, as I treat trolls in the communities I moderate more humanely.
 
 At this moment I do not know what's next, I guess...
 
