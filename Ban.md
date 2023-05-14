@@ -45,11 +45,11 @@ The current committee is using this as an excuse for a permanent ban, but this i
 
 ---
 
-I find the punishment by the committee unfair and disproportionate, and the fact that they are forbidding me from appealing their decision authoritarian.
+I find the punishment by the committee unfair and disproportionate—especially since they never warned me—and the fact that they are forbidding me from appealing their decision authoritarian.
 
 But it does not surprise me, as I was not allowed to appeal their previous decision either, so their lack of due process was already known to me.
 
-After 15 years of contributions I made entirely on a voluntary basis, I was not granted one final message. I wasn't even thanked for all my work.
+After 15 years of contributions I made entirely on a voluntary basis, I was not granted one final message. I wasn't even thanked for all my work. I was just blocked from the list like a filthy troll.
 
 At this moment I do not know what's next, I guess...
 
