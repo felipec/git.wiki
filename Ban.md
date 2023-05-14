@@ -10,6 +10,8 @@ As a reward of all my selfless contributions to the Git community—100% of whic
 
 Being a moderator of various communities myself, this is something I don't do, even to random users I do not know. I always give several warnings before hitting them with the permanent ban hammer, and afterwards they always have the opportunity to appeal the decision and present their case as much as they want.
 
+I do this not just because I believe it's the right thing to do, but because I believe it's standard practice in all healthy communities and societies for a reason: people in positions of authority are human, and all humans make mistakes. Bosses, police officers, even judges make mistakes. Any person in a position of authority should accept the possibility that they could have made a mistake, which is why trials and appeals exist. Miscarriages of justice exist, even when people are allowed to defend themselves.
+
 The Git Project Leadership Committee never warned me—not even a single time—and did not allow me to appeal their decision or defend myself.
 
 The current committee consists of four people, one of which has a personal vendetta against me.
