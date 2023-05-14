@@ -41,11 +41,13 @@ I sought clarification by proxy (since they didn't want me to contact them direc
 
 I did exactly as they requested. I kept sending patches to the mailing list, but did not contact anyone on the list they gave me.
 
-As proof that what I'm saying is true, here is the first message I sent after their warning, only 8 days later.
+As proof here is the first message I sent after their warning, only 8 days later:
 
- * [[PATCH] test: fix for COLUMNS and bash 5](https://lore.kernel.org/git/20210805194825.1796765-1-felipe.contreras@gmail.com/).
+ * [[PATCH] test: fix for COLUMNS and bash 5](https://lore.kernel.org/git/20210805194825.1796765-1-felipe.contreras@gmail.com/)
 
-If what the committee said was true and I was temporarily banned, why did they allow this message? And worse: why did **two members** of the committee responded to my patch? ([Ævar](https://lore.kernel.org/git/87k0kzzc91.fsf@evledraar.gmail.com/) and [Junio](https://lore.kernel.org/git/xmqqmtpuik5m.fsf@gitster.g/)).
+If what the committee was telling the truth and I was temporarily banned from the community, why did they allow this message? And worse: why did **two members** of the committee responded to my patch? ([Ævar](https://lore.kernel.org/git/87k0kzzc91.fsf@evledraar.gmail.com/) and [Junio](https://lore.kernel.org/git/xmqqmtpuik5m.fsf@gitster.g/)).
+
+This wasn't the only one, I sent several messages afterwards, and members of the committee kept responding to my patches.
 
 The current committee is using this as an excuse for a permanent ban, but this is a **lie**. I have **never** been previously banned from the community, temporarily or otherwise.
 
@@ -64,7 +66,7 @@ I find the punishment by the committee unfair and disproportionate—especially 
 
 But it does not surprise me, as I was not allowed to appeal their previous decision either, so their lack of due process was already known to me.
 
-After 15 years of contributions I made entirely on a voluntary basis, I was not granted one final message. I wasn't even thanked for all my work. I was just blocked from the list with no recourse like a filthy troll—worse than that actually, as I treat trolls in the communities I moderate more humanely.
+After 15 years of contributions I made entirely on a voluntary basis, I was not granted one final message. I wasn't even thanked for all my work. I was just blocked from the list with no recourse like a filthy troll—worse than that, actually, as I treat actual trolls in the communities I moderate more humanely than they did to me.
 
 At this moment I do not know what's next, I guess...
 
