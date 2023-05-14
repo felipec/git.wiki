@@ -1,6 +1,6 @@
 I have been permanently banned from the Git project by The Git Project Leadership Committee.
 
-This does not come to a surprise to me, since Junio C Hamano (the maintainer of the Git project and member of the committee) has a personal vendetta against me, and yesterday (2023-05-12) appeared to be visibly angry with me (enough so that [he could not write correctly](https://lore.kernel.org/git/xmqqh6shnrur.fsf@gitster.g/)). 23 hours later I'm permanently banned with **zero warning**.
+This does not come to a surprise to me, since Junio C Hamano (the maintainer of the Git project and member of the committee) has a personal vendetta against me, and yesterday (2023-05-12) appeared to be clearly angry with me and unhinged (enough so that [he could not write correctly](https://lore.kernel.org/git/xmqqh6shnrur.fsf@gitster.g/)). 23 hours later I'm permanently banned with **zero warning**.
 
 I have sent 6564 messages in total to the mailing list, the first one in 2008 ([About git pretty](https://lore.kernel.org/git/94a0d4530808221624m26034923pbc1f97cb4c4203d8@mail.gmail.com/)), I managed to land [527 patches](https://git.kernel.org/pub/scm/git/git.git/log/?qt=author&q=felipe.contreras) in upstream git, but in addition I have at this moment 1077 patches distributed in 181 branches, which you can find in my fork: [felipec/git](https://github.com/felipec/git/branches).
 
@@ -39,9 +39,13 @@ I sought clarification by proxy (since they didn't want me to contact them direc
 
 > The "warning" from CoC is really about not engaging with folks who might not want to engage with him. If he wants to send patches to the list, I don't think the warning precludes that.
 
-I fulfilled their request in full.
+I did exactly as they requested. I kept sending patches to the mailing list, but did not contact anyone on the list they gave me.
 
-I kept sending patches to the mailing list, but did not contact anyone on the list they gave me.
+As proof that what I'm saying is true, here is the first message I sent after their warning, only 8 days later.
+
+ * [[PATCH] test: fix for COLUMNS and bash 5](https://lore.kernel.org/git/20210805194825.1796765-1-felipe.contreras@gmail.com/).
+
+If what the committee said was true and I was temporarily banned, why did they allow this message? And worse: why did **two members** of the committee responded to my patch? ([Ævar](https://lore.kernel.org/git/87k0kzzc91.fsf@evledraar.gmail.com/) and [Junio](https://lore.kernel.org/git/xmqqmtpuik5m.fsf@gitster.g/)).
 
 The current committee is using this as an excuse for a permanent ban, but this is a **lie**. I have **never** been previously banned from the community, temporarily or otherwise.
 
