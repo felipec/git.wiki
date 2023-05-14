@@ -16,6 +16,8 @@ The current committee consists of four people, one of which has a personal vende
 
 It will take time for me to compile the **actual** reasons that likely lead to this ban. I will update this page accordingly, and write an article on my blog post: [Felipe Contreras](https://felipec.wordpress.com/).
 
+This is just my initial reaction.
+
 ---
 
 In their public statement ([Git's Code of Conduct, and community updates](https://lore.kernel.org/git/ZF%2F38DXNYMsZjvy4@nand.local/)) the committee argues that I was warned with a temporary ban:
@@ -47,6 +49,8 @@ I find the punishment by the committee unfair and disproportionate, and the fact
 
 But it does not surprise me, as I was not allowed to appeal their previous decision either, so their lack of due process was already known to me.
 
-After 15 years of contributions I made entirely on a voluntary basis, I was not granted one final message, nor was I thanked for all my work.
+After 15 years of contributions I made entirely on a voluntary basis, I was not granted one final message. I wasn't even thanked for all my work.
+
+At this moment I do not know what's next, I guess...
 
 Goodbye git.
