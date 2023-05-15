@@ -58,7 +58,9 @@ CoC, leading to numerous complaints from community members.
 
 That's once again **not true**. There were no repeated efforts, as only **one** decision was made, and that was a warning to not engage with certain people, not a ban from the whole community.
 
-If in their opinion I violated their [Code of Conduct](https://git.kernel.org/pub/scm/git/git.git/plain/CODE_OF_CONDUCT.md) **repeatedly**, I was **never** made aware of that. The committee has only contacted me **once**, two years ago, and did not allow me to respond.
+If in their opinion I violated their [Code of Conduct](https://git.kernel.org/pub/scm/git/git.git/plain/CODE_OF_CONDUCT.md) **repeatedly**, I was **never** made aware of that.
+
+The committee has only contacted me **once**, two years ago, and did not allow me to respond.
 
 ---
 
