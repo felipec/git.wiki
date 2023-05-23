@@ -1,14 +1,15 @@
-Welcome to the felipec's Git wiki.
+`git-fc` is a fork of Junio Hamano's git.
 
-For information about *git-fc* see the http://felipec.github.io/git/[home page].
+For the announcement of `git-fc 0.1` see: [git-fc 0.1: a new fork of git for users](https://felipec.wordpress.com/2023/05/22/git-fc-0-1/).
 
 Other related projects:
 
 * https://github.com/felipec/git-remote-hg[git-remote-hg]
 * https://github.com/felipec/git-remote-bzr[git-remote-bzr]
+* https://github.com/felipec/git-completion[git-completion]
 * https://github.com/felipec/git-related[git-related]
 * https://github.com/felipec/git-reintegrate[git-reintegrate]
 
-And my proposed patches for Git mainline and their status:
+An outdated list of patches I had sent to the mailing list:
 
 * https://github.com/felipec/git/wiki/my-patches[My patches]
