@@ -1,6 +1,6 @@
 `git-fc` is a fork of Junio Hamano's git.
 
-For the announcement of `git-fc 0.1` see: [git-fc 0.1: a new fork of git for users](https://felipec.wordpress.com/2023/05/22/git-fc-0-1/).
+For the announcement of `git-fc 0.1` see: https://felipec.wordpress.com/2023/05/22/git-fc-0-1/[git-fc 0.1: a new fork of git for users].
 
 Other related projects:
 
